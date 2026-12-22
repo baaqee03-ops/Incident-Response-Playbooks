@@ -1,0 +1,36 @@
+
+name: Incident Response Documentation CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Validate required documentation
+        run: |
+          for file in \
+            README.md \
+            Phishing-Response.md \
+            Ransomware-Response.md \
+            Compromised-Account.md \
+            Malware-Response.md \
+            Incident-Report-Template.md \
+            Sample-Incident-Report.md
+          do
+            if [ ! -s "$file" ]; then
+              echo "Missing or empty: $file"
+              exit 1
+            fi
+            echo "PASSED: $file"
+          done
