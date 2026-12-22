@@ -62,3 +62,5 @@ must be adapted to organizational policies before use.
 baaqee03-ops
 
 Cybersecurity Engineer | CompTIA Security+ | USMC Veteran
+
+[![Documentation Validation](https://github.com/baaqee03-ops/Incident-Response-Playbooks/actions/workflows/documentation-validation.yml/badge.svg?branch=main)](https://github.com/baaqee03-ops/Incident-Response-Playbooks/actions/workflows/documentation-validation.yml)
