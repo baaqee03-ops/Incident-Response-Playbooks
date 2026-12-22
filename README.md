@@ -3,6 +3,8 @@ Enterprise cybersecurity incident response playbooks, investigation procedures, 
 
 # Incident Response Playbooks
 
+[![Documentation Validation](https://github.com/baaqee03-ops/Incident-Response-Playbooks/actions/workflows/documentation-validation.yml/badge.svg?branch=main)](https://github.com/baaqee03-ops/Incident-Response-Playbooks/actions/workflows/documentation-validation.yml)
+
 ![Security](https://img.shields.io/badge/Cybersecurity-Incident_Response-blue)
 ![NIST](https://img.shields.io/badge/Framework-NIST-green)
 ![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK-red)
